@@ -4,3 +4,6 @@
 ### Elvégzett javítások
 ### Eredmény
 ![](http://i66.tinypic.com/9gy1hw.png)
+### Összegzés
+* 4 bug javítása történt meg
+* 29 code smells javítás
