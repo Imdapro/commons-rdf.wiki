@@ -1,2 +1,2 @@
-## Megoldás
+## Feladat megoldása
 ...
