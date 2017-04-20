@@ -33,5 +33,5 @@ Talán külön kezeltem volna a már ismert statikus típusokat, amiket definiá
 Tetszett, hogy éltek a komment adta lehetőséggel és leírták hogy mi történik és miért, ahol nem volt egyértelmű.
 
 ### IRIImpl
-Egész szép kód, rövid osztály, behatárolt feladat. Mivel inkább tároló, mint bármi más, el is várt, hogy egyszerű legyen és ne legyen benne nagy logika.
+Egész szép kód, rövid osztály, behatárolt feladat. Mivel inkább tároló, mint bármi más, el is várt, hogy egyszerű legyen és ne legyen benne nagy logika.<br/>
 Ami szembetűnt, az a konstruktor maga. Az URI.create() metódusát hívja a kapott stringen, ami kivételt eredményezhet. Még kommentben is megjegyzi, hogy IllegalArgumentException-t kell kapnunk, ha az iri string érvénytelen, mégsem kezd semmit a hibával. El kéne kapnia, vagy tovább dobnia. Bármelyik jobb döntés lenne ennél.
