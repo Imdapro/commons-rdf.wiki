@@ -1,4 +1,5 @@
 # Feladat megoldása
+[Issue](https://github.com/Imdapro/commons-rdf/issues/3)
 
 ## Választott tool: gitlab
 A csapat úgy döntött, hogy szeretne megismerni egy újabb tool-t, amivel az üzleti életben is találkozhat. Így esett a váasztás a Gerrit-hez hasonló GitLab-ra.<br/>
