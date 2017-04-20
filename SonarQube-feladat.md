@@ -17,6 +17,7 @@ vizsgálva volt a változó.
 * Az okkal (RuntimeException dobatása érdekében) felüldefiniált clone() 
 metódust copy konstruktorra szerette volna cseréltetni, és külön jelzett 
 a kivétel dobásával kapcsolatban is.
+
 A többi és egyben kijavított hibával egyetérthettünk a vizsgálat 
 eredményével, bár ilyen vizsgálat során néha szubjektív az, hogy az adott 
 "hiba" az-e vagy sem.
