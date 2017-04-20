@@ -10,7 +10,7 @@
 ### Megjegyzés a SonarQube vizsgálattal kapcsolatban
 Nem minden bug és code smell került javításra, ennek oka pedig, hogy a
 SonarQube olyan hibákat vélt felfedezni, amely többünk által ellenőrizve
-sem volt hibás, például:
+sem volt az, például:
 * Sérelmezte, hogy Optional<> típus get() metódusa hívódik előtte való 
 isPresent() check nélkül, mikor a get() hívás előtt közvetlenül mindenhol 
 vizsgálva volt a változó.
