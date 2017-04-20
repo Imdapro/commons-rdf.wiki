@@ -2,7 +2,7 @@
 [Issue](https://github.com/Imdapro/commons-rdf/issues/3)
 
 ## Választott tool: gitlab
-A csapat úgy döntött, hogy szeretne megismerni egy újabb tool-t, amivel az üzleti életben is találkozhat. Így esett a váasztás a Gerrit-hez hasonló GitLab-ra.<br/>
+A csapat úgy döntött, hogy szeretne megismerni egy újabb tool-t, amivel az üzleti életben is találkozhat. Így esett a választás a Gerrit-hez hasonló GitLab-ra.<br/>
 A GitLab egy web alapú manager (elsősorban) git-es repok követésére, karbantartására, dokumentálására. A GitHub-hoz képest számos előnnyel rendelkezik, melyeket jelen házi feladat során ugyan nem merítettünk ki egytől egyig (SVN repo behúzása, issue-ból branch létrehozása még könnyebbé téve a nyomon követést, WIP védelem, beépített CI/CD tool és még sok más), mégis számításba vettük a döntésnél. Gerrit-tel is összemértük, és ismét a GitLab irányába dőlt a mérleg.<br/>
 Így hát importáltuk a GitHub-os projektet [GitLab-on ](https://TitanillaGats@gitlab.com/TitanillaGats/commons-rdf.git) és ezzel tulajdonképpen lehetővé is tettük a feladat elvégzését.
 
@@ -15,7 +15,7 @@ Arra jutottunk, hogy mivel a kód egy részét kell manuálisan átvizsgálnunk,
 **2. Commit üzenetek minősíthetetlensége**<br/>
    Ahogy az előző pontban is említettem, a legtöbb commit egyszerűen pár szóban leírja, hogy szerinte mit csinált. Látszik, hogy nemrég történt ebben változás és elkezdték az issue-kat hivatkozni, de nem lett általános szabály vagy norma, amit minden közreműködő követne.<br/>
 **3. Kommentek**<br/>
-   Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerint is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.<br/>
+   Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerinti értelemben is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak a személynek, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.<br/>
 **4. Final jelző mindenen és bármin**<br/>
    Egyszer csak hirtelen minden elé írtak egy final jelzőt. A commit üzenetből nem derül ki más, mint hogy ez történt (*"Add final modifier to private fields."*). Issue sincs csatolva egyik ilyen commit-hoz sem, így attól tartok, már sosem értem meg, hogy miért történt.<br/>
 **5. Impl**<br/>
