@@ -27,3 +27,7 @@ Azért lett ez az osztály az első, mert megpróbáltuk futtatni a TypesTest f�
 ### LiteralImpl
 Azt találtam, hogy az ntriplesString() függvényben a speciális karakterek escape-elése picit el van rejtve. Egymás után fűzött replace hívásokkal cseréli le azokat a szekvenciákat, amikre ő gondolt. Ebben rögtön az első hibalehetőség az, hogy nem gondolt mindenre, vagy amennyiben bejön egy újabb kombináció, emlékezni kell, hogy ehhez hozzá kell adni azt a "kivételt" is. Pedig nincs másról szó, mint hogy van egy speciális karakter, a backslash, amit ahhoz, hogy a fordító ne értelmezzen, escape-elni kell. A cél érdekében tehát minden \ helyett \\-t szeretnénk, ami a replaceAll() segítségével könnyen megvalósítható. És van egy másik különlegesként kezelt karakter, ami az idézőjel, ezt is escapelni kell. Tehát " helyett \"-et szeretnénk.<br/>
 Egyébként a jelenlegi kód elrejti azt, hogy az idézőjel maga is különleges karakter. Legalábbis kevésbé szembetűnő, mint a replaceAll() használatával.
+
+### Types
+Talán külön vettem volna a már ismert statikus típusokat, amiket definiál és felépít belőlük egy listát. Úgy jobban áttekinthető lenne az osztály, mivel most a háromnegyede statikus adat, ami az osztály végére szorítja az érdemi részt.<br/>
+Tetszett, hogy éltek a komment adta lehetőséggel és leírták hogy mi történik és miért, ahol nem volt egyértelmű.
