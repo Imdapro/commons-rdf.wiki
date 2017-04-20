@@ -16,7 +16,7 @@ Arra jutottunk, hogy mivel a kód egy részét kell manuálisan átvizsgálnunk,
 3. Kommentek<br/>
    Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerint is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.
 4. Final jelző mindenen és bármin<br/>
-   Egyszer csak hirtelen minden elé írtak egy final jelzőt. A commit üzenetből nem derül ki más, mint hogy ez történt (> Add final modifier to private fields.> ).
+   Egyszer csak hirtelen minden elé írtak egy final jelzőt. A commit üzenetből nem derül ki más, mint hogy ez történt (*"Add final modifier to private fields."*).
 
 ### AbstractRDFParser
 Azért lett ez az osztály az első, mert megpróbáltuk futtatni a TypesTest fájlban definiált JUnit teszteket és hibát kaptunk, már a változtatásaink előtt. A JUnit teszt javítása a következő részfeladat, ezért inkább a hiba okára koncentráltunk a másik oldalon, ahol azt találtuk, hogy a repo tulajdonosa 2 hónappal ezelőtt, egyéb változtatások mellett, a tagváltozó hivatkozást metódus hívásra cserélte. A hivatkozott (RDFSyntax) osztály azonban nem változott. Értelmes commit üzenet sem volt hozzá.
