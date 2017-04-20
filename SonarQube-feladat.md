@@ -18,6 +18,6 @@ vizsgálva volt a változó.
 metódust copy konstruktorra szerette volna cseréltetni, és külön jelzett 
 a kivétel dobásával kapcsolatban is.
 
-A többi és egyben kijavított hibával egyetérthettünk a vizsgálat 
+A többi és egyben kijavított hibával egyetérthettünk a SonarQube analízis
 eredményével, bár ilyen vizsgálat során néha szubjektív az, hogy az adott 
 "hiba" az-e vagy sem.
