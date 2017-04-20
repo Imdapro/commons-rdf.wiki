@@ -9,15 +9,15 @@ A GitLab egy web alapú manager (elsősorban) git-es repok követésére, karban
 Arra jutottunk, hogy mivel a kód egy részét kell manuálisan átvizsgálnunk, így elkezdjük bújni a kódot és minden felmerülő kérdést, szépítést, javítást leírunk megjegyzésben.
 
 ### Általános észrevételek
-**1. Issue-k követésének hiánya (az esetek 80%-ban)**<br/>
+**   1. Issue-k követésének hiánya (az esetek 80%-ban)**<br/>
    A commit-ok nem köthetőek issue-khoz. Ami a pár szavas, vagy triviális commit üzeneteknél kifejezetten hátráltatja a változtatás megértését.<br/>
-**2. Commit üzenetek minősíthetetlensége**<br/>
+**   2. Commit üzenetek minősíthetetlensége**<br/>
    Ahogy az előző pontban is említettem, a legtöbb commit egyszerűen pár szóban leírja, hogy szerinte mit csinált. Látszik, hogy nemrég történt ebben változás és elkezdték az issue-kat hivatkozni, de nem lett általános szabály vagy norma, amit minden közreműködő követne.<br/>
-**3. Kommentek**<br/>
+**   3. Kommentek**<br/>
    Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerint is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.<br/>
-**4. Final jelző mindenen és bármin**<br/>
+**   4. Final jelző mindenen és bármin**<br/>
    Egyszer csak hirtelen minden elé írtak egy final jelzőt. A commit üzenetből nem derül ki más, mint hogy ez történt (*"Add final modifier to private fields."*). Issue sincs csatolva egyik ilyen commit-hoz sem, így attól tartok, már sosem értem meg, hogy miért történt.<br/>
-**5. Impl**<br/>
+**   5. Impl**<br/>
    A CleanCode elveknek megy ellen a sok Impl postfix-szel, amik egyébként megtévesztőnek is bizonyultak. Ugyanis az Impl azt sugallja, hogy az egy implementációja valaminek. Egy szemi-kész dolog (lehet hogy kész van, de lehet hogy még csak halad afelé, mindenesetre nem absztrakt osztályról vagy interfész-ről van szó). Csakhogy nem minden implementációt jelölnek Impl postfixszel. Így van olyan osztály, amiről azt gondoljuk, hogy absztrakt vagy csak valamilyen interfész, közben azonban implementáció, szemi-kész osztály.
 
 ### AbstractRDFParser
