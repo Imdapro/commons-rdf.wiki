@@ -6,6 +6,7 @@
 ### Összegzés
 * 4 bug javítása történt meg
 * 29 code smells javítás
+* Az elértük a a passed szintet a qualitygate-n
 ### Megjegyzés a SonarQube vizsgálattal kapcsolatban
 Nem minden bug és code smell került javításra, ennek oka pedig, hogy a
 SonarQube olyan hibákat vélt felfedezni, amely többünk által ellenőrizve
