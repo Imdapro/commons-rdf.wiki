@@ -29,5 +29,9 @@ Azt találtam, hogy az ntriplesString() függvényben a speciális karakterek es
 Egyébként a jelenlegi kód elrejti azt, hogy az idézőjel maga is különleges karakter. Legalábbis kevésbé szembetűnő, mint a replaceAll() használatával.
 
 ### Types
-Talán külön vettem volna a már ismert statikus típusokat, amiket definiál és felépít belőlük egy listát. Úgy jobban áttekinthető lenne az osztály, mivel most a háromnegyede statikus adat, ami az osztály végére szorítja az érdemi részt.<br/>
+Talán külön kezeltem volna a már ismert statikus típusokat, amiket definiál és felépít belőlük egy listát. Úgy jobban áttekinthető lenne az osztály, mivel most a háromnegyede statikus adat, ami az osztály végére szorítja az érdemi részt.<br/>
 Tetszett, hogy éltek a komment adta lehetőséggel és leírták hogy mi történik és miért, ahol nem volt egyértelmű.
+
+### IRIImpl
+Egész szép kód, rövid osztály, behatárolt feladat. Mivel inkább tároló, mint bármi más, el is várt, hogy egyszerű legyen és ne legyen benne nagy logika.
+Ami szembetűnt, az a konstruktor maga. Az URI.create() metódusát hívja a kapott stringen, ami kivételt eredményezhet. Még kommentben is megjegyzi, hogy IllegalArgumentException-t kell kapnunk, ha az iri string érvénytelen, mégsem kezd semmit a hibával. El kéne kapnia, vagy tovább dobnia. Bármelyik jobb döntés lenne ennél.
