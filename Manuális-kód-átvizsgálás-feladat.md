@@ -9,14 +9,13 @@ A GitLab egy web alapú manager (elsősorban) git-es repok követésére, karban
 Arra jutottunk, hogy mivel a kód egy részét kell manuálisan átvizsgálnunk, így elkezdjük bújni a kódot és minden felmerülő kérdést, szépítést, javítást leírunk megjegyzésben.
 
 ### Általános észrevételek
-1. Issue-k követésének hiánya (az esetek 80%-ban)
-⋅⋅⋅A commit-ok nem köthetőek issue-khoz. Ami a pár szavas, vagy triviális commit üzeneteknél kifejezetten hátráltatja a változtatás megértését.
-2. Commit üzenetek minősíthetetlensége
-⋅⋅⋅Ahogy az előző pontban is említettem, a legtöbb commit egyszerűen pár szóban leírja, hogy szerinte mit csinált. Látszik, hogy nemrég történt ebben változás és elkezdték az issue-kat hivatkozni, de nem lett általános szabály vagy norma, amit minden közreműködő követne.
-3. Kommentek
-⋅⋅⋅Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerint is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.
-4. Final jelző mindenen és bármin
-⋅⋅⋅
+1. Issue-k követésének hiánya (az esetek 80%-ban)<br/>
+   A commit-ok nem köthetőek issue-khoz. Ami a pár szavas, vagy triviális commit üzeneteknél kifejezetten hátráltatja a változtatás megértését.
+2. Commit üzenetek minősíthetetlensége<br/>
+   Ahogy az előző pontban is említettem, a legtöbb commit egyszerűen pár szóban leírja, hogy szerinte mit csinált. Látszik, hogy nemrég történt ebben változás és elkezdték az issue-kat hivatkozni, de nem lett általános szabály vagy norma, amit minden közreműködő követne.
+3. Kommentek<br/>
+   Sok helyen, főleg ahol logika van implementálva, hiányzik a komment. Szó szerint is, de az emberben is hiányérzetet kelt. Hiszen elhihetjük, hogy aki azt a kódot írta, becsületesen átnézte a vonatkozó szabályokat és azokat követve implementálta a kódrészletet. Magyarázat nélkül sosem tudhatjuk, hogy jól értette-e a feladatot, logikailag helyesen implementálta az adott függvényt, amennyiben azóta történt változás a szabályokban, érinti-e azt az adott részt és ha igen, akkor hogyan. Plusz munka lesz mindennek utánajárni annak, aki karban szeretné tartani a kódrészletet. Arról nem is beszélve, hogy az ember feledékeny és pár hónap vagy év távlatából, ismét fel kell az írónak is találni a meleg vizet, hogy hozzá tudjon nyúlni.
+4. Final jelző mindenen és bármin<br/>
 
 ### AbstractRDFParser
 Azért lett ez az osztály az első, mert megpróbáltuk futtatni a TypesTest fájlban definiált JUnit teszteket és hibát kaptunk, már a változtatásaink előtt. A JUnit teszt javítása a következő részfeladat, ezért inkább a hiba okára koncentráltunk a másik oldalon, ahol azt találtuk, hogy a repo tulajdonosa 2 hónappal ezelőtt, egyéb változtatások mellett, a tagváltozó hivatkozást metódus hívásra cserélte. A hivatkozott (RDFSyntax) osztály azonban nem változott. Értelmes commit üzenet sem volt hozzá.
