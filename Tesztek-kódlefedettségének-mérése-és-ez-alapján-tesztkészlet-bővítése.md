@@ -6,3 +6,5 @@
 * QuadImpl-hez tesztosztály készítve
 * TypesTest bővítve
 * A DatasetImpl, és a GraphImpl osztályokban is próbáltam növelni a kódlefedettséget, de voltak részek, amiket sehogy sem sikerült elérni. -- [Márk](https://github.com/Imdapro)
+
+## Eredmény ##
